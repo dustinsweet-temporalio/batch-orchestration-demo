@@ -1,0 +1,63 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+
+# Temporal
+# Workflow history JSON dumps pulled for replay testing
+# (see replay_test.py). Uncomment the ignore if you'd rather keep these
+# out of the repo entirely; leave it commented if you intend to COMMIT a
+# handful of representative histories so CI can replay against them,
+# which is the pattern replay_test.py describes.
+# tests/histories/*.json
+*.history.json
+
+# Local Temporal dev server state, if run with persistence
+temporal-dev-server-*.db
+*.sqlite
+*.sqlite3
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
